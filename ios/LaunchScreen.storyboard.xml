@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_1" orientation="portrait" appearance="dark"/>
+    <accessibilityOverrides isEnabled="YES" dynamicTypePreference="2"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController automaticallyAdjustsScrollViewInsets="NO" modalPresentationStyle="fullScreen" id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" autoresizesSubviews="NO" clearsContextBeforeDrawing="NO" contentMode="scaleAspectFill" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="jB4-uU-Cjf">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="414" id="2eG-Vm-3M7"/>
+                                    <constraint firstAttribute="height" constant="896" id="xSv-nr-c7w"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" insetsLayoutMarginsFromSafeArea="NO" image="Image 2" translatesAutoresizingMaskIntoConstraints="NO" id="FNj-JE-9WQ">
+                                <rect key="frame" x="0.0" y="414" width="414" height="482"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="482" id="PEn-jm-4t0"/>
+                                    <constraint firstAttribute="width" constant="414" id="WBi-iC-Yzh"/>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="482" id="WTw-jJ-6no"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image 1" translatesAutoresizingMaskIntoConstraints="NO" id="pCe-x2-osA">
+                                <rect key="frame" x="61" y="155" width="292" height="309"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="292" id="E1b-oJ-gBu"/>
+                                    <constraint firstAttribute="height" constant="309" id="HER-Dc-AoU"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Image 4" translatesAutoresizingMaskIntoConstraints="NO" id="YLL-qz-20w">
+                                <rect key="frame" x="87" y="384" width="240" height="128"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Bcu-3y-fUS"/>
+                        <color key="backgroundColor" systemColor="labelColor"/>
+                        <constraints>
+                            <constraint firstItem="pCe-x2-osA" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="0WR-YX-NAv"/>
+                            <constraint firstItem="FNj-JE-9WQ" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="DPm-d2-6Ru"/>
+                            <constraint firstAttribute="bottom" secondItem="jB4-uU-Cjf" secondAttribute="bottom" id="K9U-vw-Ysh"/>
+                            <constraint firstItem="FNj-JE-9WQ" firstAttribute="leading" secondItem="Bcu-3y-fUS" secondAttribute="leading" id="UAX-5i-3Ul"/>
+                            <constraint firstItem="pCe-x2-osA" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" constant="-138.5" id="Xog-9e-6kT"/>
+                            <constraint firstItem="FNj-JE-9WQ" firstAttribute="bottom" secondItem="jB4-uU-Cjf" secondAttribute="bottom" id="YyY-pr-M2d"/>
+                            <constraint firstItem="FNj-JE-9WQ" firstAttribute="trailing" secondItem="jB4-uU-Cjf" secondAttribute="trailing" id="Z7s-Tc-u5h"/>
+                            <constraint firstItem="pCe-x2-osA" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="bsz-A7-UB3"/>
+                            <constraint firstItem="jB4-uU-Cjf" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="cIP-yc-cb1"/>
+                            <constraint firstItem="Bcu-3y-fUS" firstAttribute="trailing" secondItem="FNj-JE-9WQ" secondAttribute="trailing" id="m6j-cI-bBO"/>
+                            <constraint firstItem="FNj-JE-9WQ" firstAttribute="leading" secondItem="jB4-uU-Cjf" secondAttribute="leading" id="tAd-B5-GVF"/>
+                        </constraints>
+                    </view>
+                    <extendedEdge key="edgesForExtendedLayout"/>
+                    <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="795.6521739130435" y="268.52678571428572"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Image" width="295" height="639"/>
+        <image name="Image 1" width="148.5" height="175"/>
+        <image name="Image 2" width="393" height="448"/>
+        <image name="Image 4" width="131.5" height="7"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

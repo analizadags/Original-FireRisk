@@ -1,0 +1,49 @@
+{
+  "answersTheQuestions": {
+    "Approx ground floor area in M2": "Ываыа",
+    "Approx total (gross) floor area in M2": "Ываыва",
+    "Detail any fire loss experience within the premises:": "Ывавыаываываываываываываыа]]",
+    "Detail any other relevant information:": "Yes",
+    "Disabled employees:": "Ывавыаыва",
+    "Floors on which car parking is provided: ": "Ываыва",
+    "Number of floors entirely below ground level:": "Ывавыа",
+    "Occupants in remote areas and lone workers:": "Ывавыаываываываываываыва",
+    "Other disabled occupants:": "Ывавыаываыва",
+    "Other legislation that makes significant  `${requirements for fire precautions in these premises (other than the Building Regulations 2010 as amended):": "Ывавыа",
+    "Sleeping occupants:": "Ывавыа",
+    "The following fire safety legislation applies to these premises:": "Выаыва",
+    "The legislation that 6.3 refers to is enforced by:": "Ываыаа",
+    "This legislation that 6.1 refers to is enforced by:": "Ываа",
+    "Young persons employed (under 18)": "Ывавыаываываываываываываыа"
+  },
+  "completedQuestionStep": 1,
+  "countAnswer": 15,
+  "country": {
+    "callingCode": ["376"],
+    "cca2": "AD",
+    "currency": ["EUR"],
+    "flag": "flag-ad",
+    "name": "Andorra",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "id": "1730041492002",
+  "negativeAnswer": [],
+  "premises": {
+    "address": "Ывавыа",
+    "assessor": "Ываываыва",
+    "city": "Ваываывы",
+    "dateFireRiskAssessment": "2024-10-27T15:02:56.496Z",
+    "datePreviousFireRiskAssessment": "2024-10-27T15:02:56.496Z",
+    "namePremises": "Ывавыа вау",
+    "personsConsulted": "Ываыав",
+    "photo": "file:///Users/macbookair13/Library/Developer/CoreSimulator/Devices/6EB3EF15-E709-4B03-9D2E-8B2B3AA492E6/data/Containers/Data/Application/F6EE3524-9E31-4D8C-943A-B39698B750D9/tmp/7F221C9C-E863-43E3-98C9-C150774D44F3.png",
+    "postCode": "Ыаываввы",
+    "progress": 0,
+    "reportValidatedBy": "Ыаваыва",
+    "responsiblePerson": "Ываыва",
+    "suggestedDateForReview": "2024-10-27T15:02:56.496Z"
+  },
+  "status": 0.6,
+  "type": "Commercial"
+}

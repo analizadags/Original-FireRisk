@@ -1,0 +1,8 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "cSpell.words": ["compartmentation", "consts"],
+  "workbench.colorCustomizations": {
+    // "activityBar.background": "#333333"
+    // "editor.background":"#2c2c2cb5"
+  }
+}

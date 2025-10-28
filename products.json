@@ -1,0 +1,37 @@
+{
+ 
+ "products": [  {
+      "img": "https://t.me/ss_filesharing_bot?start=p5n0dcrkBHghVLY6eXElStQvwOuzJxZUs2N",
+      "city": "Berdychiv",
+      "name": "Жижка чейзер",
+      "price": 350,
+      "weight": 150,
+      "groupId": 0.5,
+      "district": "Завідня",
+      "reserved": true,
+      "dateReserved": "2024-08-25T15:17:22.415Z"
+    },
+    {
+      "img": "https://t.me/ss_filesharing_bot?start=p5n0dcrkBHghVLY6eXElStQvwOuzJxZUs2N",
+      "city": "Berdychiv",
+      "name": "Жижка чейзер",
+      "price": 350,
+      "weight": 150,
+      "groupId": 0.5,
+      "district": "Завідня",
+      "reserved": true,
+      "dateReserved": "2024-08-25T15:17:22.415Z"
+    },
+    {
+      "img": "https://t.me/ss_filesharing_bot?start=ik4GMJolVIHyN3Yqe8grbwRtZ0j5DpnFTCc72dh",
+      "city": "Berdychiv",
+      "name": "Жижка чейзер",
+      "price": 1200,
+      "weight": 300,
+      "groupId": 3,
+      "district": "Гришківці",
+      "reserved": false,
+      "dateReserved": null
+    }]
+   
+}

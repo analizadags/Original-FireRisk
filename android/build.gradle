@@ -1,0 +1,24 @@
+buildscript {
+    ext {
+        buildToolsVersion = "35.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 35
+        targetSdkVersion = 34
+        ndkVersion = "26.1.10909125"
+        kotlinVersion = "1.9.24"
+    }
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+           url 'https://my.nutrient.io/maven/'
+        }
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.1.0") // Specify Android Gradle Plugin version
+        classpath("com.facebook.react:react-native-gradle-plugin:0.72.0") // Specify React Native plugin version
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlinVersion") // Using defined Kotlin version
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"
